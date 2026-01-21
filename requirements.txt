@@ -1,0 +1,15 @@
+# Web Framework & Database
+Django==5.1.*
+django-environ==0.11.*
+psycopg[binary]==3.2.*
+pgvector==0.3.*
+
+# Local LLM & RAG (2026 Stable)
+langchain==1.2.*
+langchain-community==0.4.*
+langchain-ollama==1.0.*
+langchain-text-splitters==1.1.*
+
+# Local Embeddings & Processing
+sentence-transformers==3.3.*
+pypdf==5.1.*
